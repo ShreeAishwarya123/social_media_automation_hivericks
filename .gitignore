@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Configuration (contains secrets)
+config.yaml
+*.json
+!requirements*.txt
+!package*.json
+!package-lock.json
+
+# Credentials and authentication
+client_secrets.json
+youtube_credentials.json
+instagram_session_*.json
+cookies.json
+auth/
+
+# Generated files
+scheduled_posts.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+/uploads/
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+

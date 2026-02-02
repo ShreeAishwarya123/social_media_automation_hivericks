@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  hive-app:
+    build: .
+    container_name: social-media-automation
+    
+    ports:
+      - "8000:8000"
+    
+    volumes:
+      - ./uploads:/app/uploads
+      - ./social_media_automation.db:/app/social_media_automation.db
+    
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONPATH=/app
+    
+    restart: unless-stopped
+    
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
